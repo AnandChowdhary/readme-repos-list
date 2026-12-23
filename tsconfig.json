@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "target": "esnext",
     "module": "commonjs",
     "lib": ["dom", "esnext"],
@@ -13,7 +13,9 @@
     "emitDecoratorMetadata": true,
     "declarationDir": "./dist",
     "outDir": "./dist",
-    "typeRoots": ["node_modules/@types", "@types"]
+    "typeRoots": ["node_modules/@types", "@types"],
+    "types": ["node", "jest"],
+    "rootDir": "./src"
   },
   "include": ["src", "tooling"],
   "exclude": ["node_modules"]
