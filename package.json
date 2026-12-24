@@ -41,7 +41,7 @@
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@actions/core": "^1.2.6",
+    "@actions/core": "^1.11.1",
     "@actions/github": "^4.0.0",
     "@koj/config": "^1.2.5"
   },
