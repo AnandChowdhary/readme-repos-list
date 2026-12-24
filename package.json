@@ -4,9 +4,9 @@
   "description": "GitHub Action to list repositories in a README",
   "main": "dist/index.js",
   "scripts": {
-    "package": "ncc build --source-map",
     "test": "jest --forceExit",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "bundle": "ncc build --source-map"
   },
   "repository": {
     "type": "git",
