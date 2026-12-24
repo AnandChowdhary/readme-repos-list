@@ -28,7 +28,7 @@ jobs:
         run: npm ci
 
       - name: Build TypeScript
-        run: npm run build
+        run: npm run typecheck
 
       - name: Run tests
         run: npm run test
